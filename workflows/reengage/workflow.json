@@ -1,0 +1,29 @@
+{
+  "key": "reengage",
+  "label": "Reach out to quiet candidates",
+  "category": "Recruiting",
+  "description": "Draft a friendly check-in for good candidates who have not replied.",
+  "order": 9,
+  "version": 1,
+  "aliases": [
+    "quiet",
+    "re-engage",
+    "reengage",
+    "idle",
+    "follow up"
+  ],
+  "nodes": [
+    {
+      "itemId": "cand-idle"
+    },
+    {
+      "itemId": "ai-reengage"
+    },
+    {
+      "itemId": "out-email"
+    },
+    {
+      "itemId": "sla-timer"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "key": "stale-candidate-sweep",
+  "label": "Stale candidate sweep",
+  "category": "Recruiting",
+  "description": "Surface stale candidates, draft re-engagement, notify the owner, and start a soft SLA timer.",
+  "order": 14,
+  "version": 1,
+  "aliases": [
+    "stale candidate",
+    "stale",
+    "sweep",
+    "sla"
+  ],
+  "nodes": [
+    {
+      "itemId": "cand-idle"
+    },
+    {
+      "itemId": "ai-reengage"
+    },
+    {
+      "itemId": "out-draft"
+    },
+    {
+      "itemId": "notify-recruiter"
+    },
+    {
+      "itemId": "sla-timer"
+    }
+  ]
+}

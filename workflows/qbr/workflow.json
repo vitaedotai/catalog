@@ -1,0 +1,30 @@
+{
+  "key": "qbr",
+  "label": "Quarterly business review",
+  "category": "New business",
+  "description": "Pull pipeline metrics, create a QBR deck, draft the narrative, and queue account review.",
+  "order": 18,
+  "version": 1,
+  "aliases": [
+    "qbr",
+    "quarterly",
+    "business review"
+  ],
+  "nodes": [
+    {
+      "itemId": "qbr-date"
+    },
+    {
+      "itemId": "pipeline-summary"
+    },
+    {
+      "itemId": "qbr-deck"
+    },
+    {
+      "itemId": "out-draft"
+    },
+    {
+      "itemId": "notify-recruiter"
+    }
+  ]
+}

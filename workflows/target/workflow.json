@@ -1,0 +1,27 @@
+{
+  "key": "target",
+  "label": "New company added to your watch list",
+  "category": "New business",
+  "description": "Flag research on the company, enrich it, and tell the owner what to do next.",
+  "order": 11,
+  "version": 1,
+  "aliases": [
+    "watch list",
+    "target company",
+    "company added"
+  ],
+  "nodes": [
+    {
+      "itemId": "bd-target"
+    },
+    {
+      "itemId": "exa-research"
+    },
+    {
+      "itemId": "ai-bd"
+    },
+    {
+      "itemId": "notify-recruiter"
+    }
+  ]
+}

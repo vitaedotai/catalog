@@ -1,0 +1,30 @@
+{
+  "key": "client-onboarding",
+  "label": "Client onboarding",
+  "category": "New business",
+  "description": "Create the branded portal, invite the hiring team, record fee notes, and flag the kickoff call.",
+  "order": 13,
+  "version": 1,
+  "aliases": [
+    "client onboarding",
+    "onboard client",
+    "branded portal"
+  ],
+  "nodes": [
+    {
+      "itemId": "bd-stage-active"
+    },
+    {
+      "itemId": "client-portal"
+    },
+    {
+      "itemId": "client-invite"
+    },
+    {
+      "itemId": "note-create"
+    },
+    {
+      "itemId": "cal-sync"
+    }
+  ]
+}

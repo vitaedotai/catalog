@@ -1,0 +1,35 @@
+{
+  "key": "in-house-ta",
+  "label": "In-House TA",
+  "category": "Recruiting",
+  "description": "Route applications, schedule interviews, prep hiring teams, and move high-match candidates forward.",
+  "order": 3,
+  "version": 1,
+  "aliases": [
+    "in-house",
+    "internal",
+    "application",
+    "interview",
+    "hiring team"
+  ],
+  "nodes": [
+    {
+      "itemId": "app-new"
+    },
+    {
+      "itemId": "ai-score"
+    },
+    {
+      "itemId": "cal-sync"
+    },
+    {
+      "itemId": "cal-zoom"
+    },
+    {
+      "itemId": "interview-prep"
+    },
+    {
+      "itemId": "rec-stage"
+    }
+  ]
+}

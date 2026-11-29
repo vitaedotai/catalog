@@ -1,0 +1,32 @@
+{
+  "key": "exec-search",
+  "label": "Exec Search",
+  "category": "Recruiting",
+  "description": "Kick off a retained mandate with rubric, sourcing research, shortlist review, and approval gates.",
+  "order": 2,
+  "version": 1,
+  "aliases": [
+    "exec",
+    "executive",
+    "retained",
+    "mandate",
+    "shortlist"
+  ],
+  "nodes": [
+    {
+      "itemId": "client-role-request"
+    },
+    {
+      "itemId": "job-rubric"
+    },
+    {
+      "itemId": "ai-sourcing"
+    },
+    {
+      "itemId": "out-draft"
+    },
+    {
+      "itemId": "tsk-approve"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "key": "new-application-review",
+  "label": "New application review",
+  "category": "Recruiting",
+  "description": "Review a new application, draft the next action, and tell the recruiter.",
+  "order": 7,
+  "version": 1,
+  "aliases": [
+    "application",
+    "applicant",
+    "review"
+  ],
+  "nodes": [
+    {
+      "itemId": "app-new"
+    },
+    {
+      "itemId": "out-draft"
+    },
+    {
+      "itemId": "notify-recruiter"
+    }
+  ]
+}
