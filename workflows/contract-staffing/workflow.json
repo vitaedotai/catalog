@@ -1,0 +1,31 @@
+{
+  "key": "contract-staffing",
+  "label": "Contract Staffing",
+  "category": "Admin",
+  "description": "Watch role status, prepare handoff tasks, draft contracts, and create invoicing actions when hired.",
+  "order": 6,
+  "version": 1,
+  "aliases": [
+    "contract",
+    "staffing",
+    "contractor",
+    "invoice"
+  ],
+  "nodes": [
+    {
+      "itemId": "offer-accepted"
+    },
+    {
+      "itemId": "docusign-envelope"
+    },
+    {
+      "itemId": "workday-sync"
+    },
+    {
+      "itemId": "stripe-invoice"
+    },
+    {
+      "itemId": "notify-recruiter"
+    }
+  ]
+}

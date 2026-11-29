@@ -1,0 +1,37 @@
+{
+  "key": "offer-onboarding",
+  "label": "Offer to onboarding handoff",
+  "category": "Admin",
+  "description": "Hand off to your e-signature, screening, and HRIS endpoints, then flag the placement invoice.",
+  "order": 16,
+  "version": 1,
+  "aliases": [
+    "offer",
+    "onboarding",
+    "handoff",
+    "e-signature",
+    "checkr",
+    "workday",
+    "bamboo"
+  ],
+  "nodes": [
+    {
+      "itemId": "offer-accepted"
+    },
+    {
+      "itemId": "docusign-envelope"
+    },
+    {
+      "itemId": "checkr-background"
+    },
+    {
+      "itemId": "workday-sync"
+    },
+    {
+      "itemId": "bamboo-sync"
+    },
+    {
+      "itemId": "stripe-invoice"
+    }
+  ]
+}

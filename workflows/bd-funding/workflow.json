@@ -1,0 +1,29 @@
+{
+  "key": "bd-funding",
+  "label": "Reach out when a company raises money",
+  "category": "New business",
+  "description": "When a company on your watch list raises money, flag research and save a first message for review.",
+  "order": 8,
+  "version": 1,
+  "aliases": [
+    "funding",
+    "raises money",
+    "raised money",
+    "new business",
+    "bd"
+  ],
+  "nodes": [
+    {
+      "itemId": "bd-funding"
+    },
+    {
+      "itemId": "exa-research"
+    },
+    {
+      "itemId": "ai-bd"
+    },
+    {
+      "itemId": "out-draft"
+    }
+  ]
+}

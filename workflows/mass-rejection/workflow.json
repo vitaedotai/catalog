@@ -1,0 +1,28 @@
+{
+  "key": "mass-rejection",
+  "label": "Mass rejection on closed role",
+  "category": "Recruiting",
+  "description": "Draft personalized rejection emails, wait for approval, and re-tag strong candidates into the pool.",
+  "order": 15,
+  "version": 1,
+  "aliases": [
+    "mass rejection",
+    "rejection",
+    "closed role",
+    "job closed"
+  ],
+  "nodes": [
+    {
+      "itemId": "job-closed"
+    },
+    {
+      "itemId": "out-email"
+    },
+    {
+      "itemId": "tsk-approve"
+    },
+    {
+      "itemId": "rec-tag"
+    }
+  ]
+}

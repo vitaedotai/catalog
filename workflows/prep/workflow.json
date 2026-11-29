@@ -1,0 +1,28 @@
+{
+  "key": "prep",
+  "label": "Send interview prep before each call",
+  "category": "Recruiting",
+  "description": "One hour before each interview, create prep notes, flag the calendar update, and remind the recruiter.",
+  "order": 10,
+  "version": 1,
+  "aliases": [
+    "interview prep",
+    "prep",
+    "meeting",
+    "calendar"
+  ],
+  "nodes": [
+    {
+      "itemId": "comms-meeting"
+    },
+    {
+      "itemId": "cal-sync"
+    },
+    {
+      "itemId": "interview-prep"
+    },
+    {
+      "itemId": "notify-recruiter"
+    }
+  ]
+}

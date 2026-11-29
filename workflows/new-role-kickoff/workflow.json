@@ -1,0 +1,35 @@
+{
+  "key": "new-role-kickoff",
+  "label": "New role kickoff",
+  "category": "Recruiting",
+  "description": "Draft the JD, attach a rubric, flag the job board post, notify Slack, and draft client follow-up.",
+  "order": 12,
+  "version": 1,
+  "aliases": [
+    "role kickoff",
+    "new role",
+    "jd",
+    "job description",
+    "job board"
+  ],
+  "nodes": [
+    {
+      "itemId": "client-role-request"
+    },
+    {
+      "itemId": "job-draft"
+    },
+    {
+      "itemId": "job-rubric"
+    },
+    {
+      "itemId": "job-post-boards"
+    },
+    {
+      "itemId": "out-slack"
+    },
+    {
+      "itemId": "out-draft"
+    }
+  ]
+}

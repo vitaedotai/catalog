@@ -1,0 +1,26 @@
+{
+  "key": "placement-teams-alert",
+  "label": "Placement alert to Teams",
+  "category": "Recruiting",
+  "description": "Post to your Microsoft Teams channel and flag the recruiter when an offer is accepted.",
+  "order": 17,
+  "version": 1,
+  "aliases": [
+    "teams",
+    "placement",
+    "placement made",
+    "offer accepted",
+    "microsoft teams"
+  ],
+  "nodes": [
+    {
+      "itemId": "offer-accepted"
+    },
+    {
+      "itemId": "out-teams"
+    },
+    {
+      "itemId": "notify-recruiter"
+    }
+  ]
+}

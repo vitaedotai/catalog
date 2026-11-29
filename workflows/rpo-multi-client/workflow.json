@@ -1,0 +1,31 @@
+{
+  "key": "rpo-multi-client",
+  "label": "RPO Multi-Client",
+  "category": "Admin",
+  "description": "Create client portals, invite hiring teams, run kickoff tasks, and keep account managers in the loop.",
+  "order": 4,
+  "version": 1,
+  "aliases": [
+    "rpo",
+    "multi-client",
+    "portal",
+    "account manager"
+  ],
+  "nodes": [
+    {
+      "itemId": "bd-stage-active"
+    },
+    {
+      "itemId": "client-portal"
+    },
+    {
+      "itemId": "client-invite"
+    },
+    {
+      "itemId": "note-create"
+    },
+    {
+      "itemId": "cal-sync"
+    }
+  ]
+}

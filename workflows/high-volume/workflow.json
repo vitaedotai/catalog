@@ -1,0 +1,34 @@
+{
+  "key": "high-volume",
+  "label": "High-Volume",
+  "category": "Recruiting",
+  "description": "Auto-score new applicants, then reject and tag the ones below your bar once a teammate approves.",
+  "order": 5,
+  "version": 1,
+  "aliases": [
+    "high-volume",
+    "volume",
+    "reject",
+    "applicants"
+  ],
+  "nodes": [
+    {
+      "itemId": "app-new"
+    },
+    {
+      "itemId": "ai-score",
+      "settings": {
+        "comparison": "below"
+      }
+    },
+    {
+      "itemId": "tsk-approve"
+    },
+    {
+      "itemId": "out-email"
+    },
+    {
+      "itemId": "rec-tag"
+    }
+  ]
+}

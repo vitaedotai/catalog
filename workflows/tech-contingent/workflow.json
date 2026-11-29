@@ -1,0 +1,29 @@
+{
+  "key": "tech-contingent",
+  "label": "Tech Contingent",
+  "category": "Recruiting",
+  "description": "Flag a CoreSignal search and Exa research every Monday, then shortlist the best engineers.",
+  "order": 1,
+  "version": 1,
+  "aliases": [
+    "tech",
+    "contingent",
+    "engineer",
+    "coresignal",
+    "monday"
+  ],
+  "nodes": [
+    {
+      "itemId": "time-cron"
+    },
+    {
+      "itemId": "core-signal-search"
+    },
+    {
+      "itemId": "exa-research"
+    },
+    {
+      "itemId": "rec-list"
+    }
+  ]
+}
